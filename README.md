@@ -20,7 +20,7 @@ Machine-readable spec: [`fda-2020-daily-values-and-thresholds.json`](./fda-2020-
 
 | Tool | Account / Signup Wall | Free Tier | Paid Pricing Model | Key Formats & Print Exports | Best For |
 |---|---|---|---|---|---|
-| **[NutritionLabelTool.com](https://nutritionlabeltool.com/)** | No (browser-local) | Free 72-DPI PNG preview + USDA recipe calculator + all formats live | **$7.99 Single / $19.99 10-SKU / $49 Brand one-time** (no subscription) | Vertical, Tabular, Linear, Dual-Column, Bilingual EN/ES, Supplement Facts, SVG + 300-DPI PDF + Avery 5163 | Cottage food bakers, Etsy makers, and small supplement brands avoiding $29–$99/mo SaaS fees |
+| **[NutritionLabelTool.com](https://nutritionlabeltool.com/)** | No (browser-local) | Free 72-DPI PNG preview + USDA recipe calculator + all formats live | **$7.99 one-time** (Single Export Pack · no subscription) | Vertical, Tabular, Linear, Dual-Column, Bilingual EN/ES, Supplement Facts, SVG + 300-DPI PDF + Avery 5163 | Cottage food bakers, Etsy makers, and small supplement brands avoiding $29–$99/mo SaaS fees |
 | **ReciPal** | Account required | Limited trial | $29 single recipe (60-day edit) or $59/mo ($49/mo annual) | Full inventory, costing & multi-SKU team database | Mid-size food manufacturers needing ongoing ERP/costing & team recipe management |
 | **FoodLabelMaker** | Account required | Free basic preview | $25–$99/mo subscription | Multi-country regulatory compliance (US/CA/EU/UK) | Export brands distributing simultaneously across international jurisdictions |
 | **CFRLabel** | Checkout required | Live preview | $19 single SKU / $49 5-SKU / $29/mo unlimited | Vertical, Tabular, Linear, Bilingual print files | Producers needing quick standalone CFR format files |
