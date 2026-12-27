@@ -1,0 +1,55 @@
+{
+  "last_verified": "2026-12",
+  "regulations": [
+    "21 CFR 101.9 (Conventional Food)",
+    "21 CFR 101.36 (Dietary Supplements)",
+    "21 CFR 101.93 (DSHEA Disclaimer)"
+  ],
+  "packaging_area_thresholds_sq_in": {
+    "standard_vertical": "> 40 sq in available labeling surface",
+    "tabular_horizontal": "12 to 40 sq in (21 CFR 101.9(j)(13))",
+    "linear_string": "<= 12 sq in (21 CFR 101.9(j)(13)(ii)(A)(2))",
+    "bilingual_en_es": "21 CFR 101.9(d)(14) required when any label representation appears in a second language"
+  },
+  "rounding_rules_21_cfr_101_9": {
+    "calories": [
+      "<5 -> 0",
+      "5-50 -> nearest 5",
+      ">50 -> nearest 10"
+    ],
+    "total_fat_g": [
+      "<0.5 -> 0",
+      "0.5-5 -> nearest 0.5",
+      ">5 -> nearest 1"
+    ],
+    "sodium_mg": [
+      "<5 -> 0",
+      "5-140 -> nearest 5",
+      ">140 -> nearest 10"
+    ],
+    "total_carb_fiber_sugars_protein_g": [
+      "<0.5 -> 0",
+      "<1 -> 'less than 1g'",
+      ">=1 -> nearest 1"
+    ]
+  },
+  "daily_values_adult_2020": {
+    "Total Fat (g)": 78,
+    "Saturated Fat (g)": 20,
+    "Cholesterol (mg)": 300,
+    "Sodium (mg)": 2300,
+    "Total Carbohydrate (g)": 275,
+    "Dietary Fiber (g)": 28,
+    "Added Sugars (g)": 50,
+    "Protein (g)": 50,
+    "Vitamin D (mcg)": 20,
+    "Calcium (mg)": 1300,
+    "Iron (mg)": 18,
+    "Potassium (mg)": 4700,
+    "Vitamin C (mg)": 90,
+    "Magnesium (mg)": 420,
+    "Zinc (mg)": 11,
+    "Vitamin B12 (mcg)": 2.4
+  },
+  "interactive_reference": "https://nutritionlabeltool.com/"
+}
